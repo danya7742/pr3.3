@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>CyberGear: Замовлення клавіатури</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Замовлення кастомної клавіатури</h2>
+        
+        <form action="#" method="post">
+            <label for="username">Ім'я та прізвище:</label><br>
+            <input type="text" id="username" name="username" required><br><br>
+
+            <label for="email">Електронна пошта:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="phone">Номер телефону:</label><br>
+            <input type="tel" id="phone" name="phone"><br><br>
+
+            <label for="size">Форм-фактор клавіатури:</label><br>
+            <select id="size" name="size">
+                <option value="60">60% (Компактна)</option>
+                <option value="75">75%</option>
+                <option value="tkl">TKL (Без цифрового блоку)</option>
+                <option value="100">Full Size (Повнорозмірна)</option>
+            </select><br><br>
+
+            <label>Тип свічів (перемикачів):</label><br>
+            <input type="radio" id="linear" name="switch" value="linear">
+            <label for="linear">Лінійні (Тихі)</label><br>
+            <input type="radio" id="tactile" name="switch" value="tactile">
+            <label for="tactile">Тактильні</label><br>
+            <input type="radio" id="clicky" name="switch" value="clicky">
+            <label for="clicky">Клікаючі (Гучні)</label><br><br>
+
+            <label for="case-color">Колір корпусу:</label><br>
+            <input type="color" id="case-color" name="case-color" value="#1F1F21"><br><br>
+
+            <label>Додаткові послуги:</label><br>
+            <input type="checkbox" id="lube" name="extras" value="lube">
+            <label for="lube">Ручне змащення свічів</label><br>
+            <input type="checkbox" id="cable" name="extras" value="cable">
+            <label for="cable">Кастомний кабель</label><br><br>
+
+            <label for="quantity">Кількість (шт):</label><br>
+            <input type="range" id="quantity" name="quantity" min="1" max="5" value="1"><br><br>
+
+            <label for="comments">Коментар до замовлення:</label><br>
+            <textarea id="comments" name="comments" rows="4" cols="30"></textarea><br><br>
+
+            <button type="submit">Оформити замовлення</button>
+        </form>
+    </div>
+
+</body>
+</html>
